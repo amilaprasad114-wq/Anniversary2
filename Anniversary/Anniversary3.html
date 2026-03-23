@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our 1st Anniversary ❤️</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap');
+
+        /* Smooth scrolling effect */
+        html { scroll-behavior: smooth; }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(-45deg, #4b0082, #ff007f, #800080, #ff69b4);
+            background-size: 400% 400%;
+            animation: gradient 10s ease infinite;
+            font-family: 'Poppins', sans-serif;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* First View Context */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 25px 45px rgba(0,0,0,0.2);
+            max-width: 450px;
+            margin: 20px;
+        }
+
+        h1 { font-family: 'Dancing Script', cursive; font-size: 3.5rem; margin: 0; }
+        
+        .main-img {
+            width: 160px; height: 160px; border-radius: 50%;
+            border: 5px solid white; object-fit: cover; margin: 20px 0;
+            box-shadow: 0 0 20px rgba(255,255,255,0.3);
+        }
+
+        /* Scroll Down Animation */
+        .scroll-hint {
+            margin-top: 30px;
+            font-size: 0.9rem;
+            animation: bounce 2s infinite;
+            opacity: 0.8;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+            40% {transform: translateY(-10px);}
+            60% {transform: translateY(-5px);}
+        }
+
+        /* Long Message Section */
+        .message-section {
+            padding: 60px 20px;
+            max-width: 800px;
+            width: 90%;
+        }
+
+        .long-text-box {
+            background: rgba(0, 0, 0, 0.25);
+            padding: 40px;
+            border-radius: 25px;
+            line-height: 2;
+            font-size: 1.1rem;
+            text-align: center;
+            border-top: 3px solid #ff007f;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .heart-icon { color: #ff007f; font-size: 30px; margin-bottom: 15px; }
+
+        .btn {
+            background: #fff; color: #ff007f; padding: 12px 30px;
+            border-radius: 50px; text-decoration: none; font-weight: bold;
+            display: inline-block; transition: 0.3s; margin-top: 30px;
+            cursor: pointer; border: none;
+        }
+
+        .btn:hover { transform: scale(1.05); box-shadow: 0 5px 15px rgba(255,255,255,0.3); }
+
+        /* Background Hearts */
+        #heartContainer { position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: -1; }
+        .floating-heart { position: absolute; color: rgba(255, 255, 255, 0.4); animation: float 6s linear infinite; }
+        @keyframes float { 0% { transform: translateY(110vh) rotate(0); opacity: 1; } 100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; } }
+    </style>
+</head>
+<body>
+
+    <div id="heartContainer"></div>
+
+    <section class="hero">
+        <div class="glass-card">
+            <h1>1 Year Together</h1>
+            <img src="img/couple.jpeg" alt="Couple" class="main-img">
+            <p style="font-size: 1.2rem;">Mage Manikeee <b>[Chamodi]</b> ta...</p>
+            <div class="scroll-hint">පල්ලෙහාට Scroll කරලා බලන්න ⬇️</div>
+        </div>
+    </section>
+
+    <section class="message-section">
+        <div class="long-text-box">
+            <div class="heart-icon">❤️</div>
+            
+            Mage Manikeee, <br><br>
+            Ada api dennage 1st Anniversary eka.mage bestie wela eda oya mage jiwitheta awe nathnam ada apita mehema katha karanna wenne na. <br><br>
+
+            Yalukamak adarekata harawala keruwe waraddak kiyala hithunu wara ananthai eth man oya mage wela adata awuruddak wenawa ewenakan mata puluwan widihata oya balagannawa kiyala man mata wechchi poronduwa thamath rakagena awa... එදා ඉඳන් අද වෙනකම් ඔයා මගේ ළඟින් හිටපු විදිහ මට හරිම විශේෂයි. සමහර වෙලාවට අපි පුංචි පුංචි දේවල් වලට රණ්ඩු වුණාට, ඒ හැම රණ්ඩුවක්ම ඉවර වුණේ අපි දෙන්නා තව තවත් ලං වෙලා. <br><br>
+
+            Mage hadawatha oyata dunna kiyala man wihiluwak newei harida ehema kollek sira love karanne eka parai mage e palaweni para oya ethanin passe kawuruth na. mage adupadu athi man lassana nathuwath athi ithin oyata mawa galapenneth nathuwa athi eth methanin ehata monawa wunath man oyata adareiiiii❤️. <br><br>
+
+            <b>රණ්ඩු වෙලා යාලු වෙලා දන්නෙම නැතුව අදට අවුරුද්දක් වෙන්නත් එනවා.... ඉතින් මැණිකේ කොහොමද ඔයාට මේක ඉතින් පුංචි තෑග්ගක් විතරයි මගෙන් ඔයාට.... කියන්න ගොඩක් දේවල් තියෙනවා එත් කියන්නෙ නැ.. ඒවා කියලා ඉවර කරොත් අයෙ කියන්න දේවල් නැති හින්දා... ටික දවසක ඉදන් ඔයා හරි වෙනස් කියලා තෙරුනත් මන් ඉතින් ඔයාට වදයක් වෙවී එක ගැන අහන්න අවේ නෑ... මන් හිතනවා ඔයා හොඳින් කියලා... දවස් වලින් මේක 365 ක් වුනාට මට නම් මේක තප්පර 2ක් 3ක් වගේ... ආදරේ කරන්න උගන්නපු, වේදනාව කියන්නෙ මොකක්ද කියලා තේරුම් කරන ඔයාට තියෙන ආදරේ තාමත් එහෙමයි ඒක කවදාවත් වෙනස් වෙන්නෙ නැ.. photos, videos කියලා මහා ලොකුවට දේවල් මන් ගාව නැ මොකද ඔයා මාත් එක්ක selfie එකක් වත් ගහන්න එන්නෙ නැනේ.. කමක් නැ ඉතින් ඔයාගෙ තිබ්බ photo එකක් තමා ඉස්සහරට දැම්මේ... ඔයා මාත් එක්ක තරහා වෙලා හිටියම ජීවිතේ මාර හිස්තැනක් හැදෙනවා කාටවත් පුරවන්න බැරි... ඒක හින්දා ලොකුකම අඩු කරලා දැන්වත් අර ඉස්සර හිටපු මන් ආස කෙල්ල වෙන්න බලන්න.. මොකද දැන් ඉන්න යක්ෂනීට මන් එච්චර කැමති නැ...තව පුංචි දෙයක් මන් ඔයාට දෙන්නම් ඉරිදා දහම් පාසලේදී... ලියුමක් ලියන්නත් හිතුනා එත් කම්මැළි හිතුනා... මගෙ ජීවිතේට මගේ මැනිකේ වෙලා ආපු එකට ගොඩක් ස්තූතිය.... ඉස්සරහටත් මන් ඔයත් එක්කම තමා කවුරු මොන දේ කිව්වත්.... මන් ඔයාගේ Suduuuu Amilaaa</b> <br><br>
+
+            Man illanne Hamaadamath me wage mage langin inna.man mage thana hadagaththata passe oyawa rajinak wage balagannawa.. eka mage poronduwak Api denna ekata lassanama lokayak hadagamu. Oya thama mage lokaya. I love you more than words can say! ❤️....
+            <br>
+            <button onclick="playMusic()" id="musicBtn" class="btn">🎵 Siduwa Play karanna Click karanna</button>
+            <audio id="mySong" loop>
+                <source src="song.mp3" type="audio/mpeg">
+            </audio>
+        </div> 
+
+        <p style="text-align: center; margin-top: 40px; opacity: 0.6; font-size: 0.8rem;">
+            Created with love by [Amila❤️] | 2025.03.27 - 2026.03.27
+        </p>
+    </section>
+
+    <script>
+        // Floating Hearts
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.className = 'floating-heart';
+            heart.innerHTML = '❤️';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.fontSize = (Math.random() * 20 + 10) + 'px';
+            heart.style.animationDuration = (Math.random() * 3 + 3) + 's';
+            document.getElementById('heartContainer').appendChild(heart);
+            setTimeout(() => heart.remove(), 6000);
+        }
+        setInterval(createHeart, 400);
+
+        // Music Function
+        var song = document.getElementById("mySong");
+        function playMusic() {
+            if (song.paused) {
+                song.play();
+                document.getElementById("musicBtn").innerHTML = "⏸️ Pause Music";
+            } else {
+                song.pause();
+                document.getElementById("musicBtn").innerHTML = "🎵 Play Our Song";
+            }
+        }
+    </script>
+</body>
+</html>
